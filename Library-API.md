@@ -17,7 +17,7 @@ Or from Crates.io:
 
 ```toml
 [dependencies]
-srx = "1.0"
+srx = "1.0.1"
 ```
 
 ---

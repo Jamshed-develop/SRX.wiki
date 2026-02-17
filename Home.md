@@ -22,7 +22,6 @@ Welcome to the **SRX (Secure Random-access Archive Format)** wiki! This is the c
 
 - **[FAQ](FAQ)** - Frequently asked questions
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-- **[Changelog](Changelog)** - Version history and changes
 
 ---
 

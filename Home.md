@@ -55,9 +55,8 @@ Welcome to the **SRX (Secure Random-access Archive Format)** wiki! This is the c
 ## 📖 External Resources
 
 - [GitHub Repository](https://github.com/Jamshed-develop/srx)
-- [SPEC.md](../SPEC.md) - Formal format specification
-- [README.md](../README.md) - Project overview
-- [RELEASE_NOTES.md](../RELEASE_NOTES.md) - Release history
+- [SPEC.md](https://github.com/Jamshed-develop/SRX/blob/main/SPEC.md) - Formal format specification
+- [README.md](https://github.com/Jamshed-develop/SRX/blob/main/README.md) - Project overview
 
 ---
 

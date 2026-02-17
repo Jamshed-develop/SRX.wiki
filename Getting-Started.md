@@ -55,17 +55,8 @@ export PATH="$PATH:$(pwd)/target/release"
 ### Option 2: Install via Cargo
 
 ```bash
-cargo install srx
+cargo install srx-rs
 ```
-
-### Option 3: Download Pre-built Binary
-
-Pre-built binaries are available for:
-- Linux (x86_64, ARM64)
-- macOS (Intel, Apple Silicon)
-- Windows (x86_64)
-
-Download from the [Releases](https://github.com/Jamshed-develop/srx/releases) page.
 
 ---
 

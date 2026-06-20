@@ -71,7 +71,7 @@ Found a bug or have a suggestion?
 
 ## 📄 License
 
-SRX is licensed under the **GNU General Public License v3.0**. See the [LICENSE](../LICENSE) file for details.
+SRX is licensed under the **GNU General Public License v3.0**. See the [LICENSE](https://github.com/Jamshed-develop/SRX/blob/main/LICENSE) file for details.
 
 ---
 
